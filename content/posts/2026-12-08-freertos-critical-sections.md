@@ -1,5 +1,5 @@
 ---
-title: "从 i++ 看 FreeRTOS 如何保护共享数据"
+title: "从i++看FreeRTOS如何保护共享数据"
 date: 2026-12-08T14:59:06+08:00
 categories: [并发]
 tags: [concurrency, embedded, kernel, mutex]

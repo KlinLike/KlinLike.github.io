@@ -1,5 +1,5 @@
 ---
-title: "你的 solution 真的是 problem 的最优解吗?"
+title: "你的solution真的是problem的最优解吗?"
 date: 2026-12-09T17:41:01+08:00
 categories: [工具与流程]
 tags: [workflow, windows, ios]

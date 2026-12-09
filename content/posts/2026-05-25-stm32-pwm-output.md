@@ -1,5 +1,5 @@
 ---
-title: "STM32 PWM 笔记：ARR/CCR 的关系与输出配置"
+title: "STM32 PWM笔记：ARR/CCR的关系与输出配置"
 date: 2026-05-25T20:23:39+08:00
 categories: [系统与性能]
 tags: [embedded, c]

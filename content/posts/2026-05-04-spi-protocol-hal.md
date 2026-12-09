@@ -1,5 +1,5 @@
 ---
-title: "SPI：与 I2C/UART 对比及四种模式"
+title: "SPI：与I2C/UART对比及四种模式"
 date: 2026-05-04T19:55:22+08:00
 categories: [系统与性能]
 tags: [embedded, protocol, spi]

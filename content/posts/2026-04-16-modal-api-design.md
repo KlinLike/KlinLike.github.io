@@ -1,5 +1,5 @@
 ---
-title: "主模式+参数：一种避免布尔爆炸的 API 设计"
+title: "主模式+参数：一种避免布尔爆炸的API设计"
 date: 2026-04-16T16:45:34+08:00
 categories: [软件工程]
 tags: [api-design, ui]

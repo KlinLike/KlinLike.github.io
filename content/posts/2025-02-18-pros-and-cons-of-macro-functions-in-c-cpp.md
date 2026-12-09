@@ -1,5 +1,5 @@
 ---
-title: "宏定义函数的利与弊 C/C++"
+title: "宏定义函数的利与弊C/C++"
 date: 2025-02-18T22:29:38+08:00
 categories: [编程语言]
 tags: [c, cpp]

@@ -1,5 +1,5 @@
 ---
-title: "STM32 重定向 printf 到 UART：fputc 与 fgetc 实现"
+title: "STM32重定向printf到UART：fputc与fgetc实现"
 date: 2026-04-10T20:06:36+08:00
 categories: [系统与性能]
 tags: [embedded, uart, c]

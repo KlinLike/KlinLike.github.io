@@ -1,5 +1,5 @@
 ---
-title: "嵌入式内存布局：data、bss 与 rodata 段"
+title: "嵌入式内存布局：data、bss与rodata段"
 date: 2026-04-22T20:30:50+08:00
 categories: [系统与性能]
 tags: [embedded, memory, c]

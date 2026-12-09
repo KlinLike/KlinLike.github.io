@@ -1,5 +1,5 @@
 ---
-title: "浅谈 FreeRTOS 任务通知"
+title: "浅谈FreeRTOS任务通知"
 date: 2026-12-05T18:04:29+08:00
 categories: [并发]
 tags: [concurrency, embedded, kernel]

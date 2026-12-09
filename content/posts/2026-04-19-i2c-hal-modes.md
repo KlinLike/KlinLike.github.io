@@ -1,5 +1,5 @@
 ---
-title: "STM32 HAL库 I2C 三种编程方式：查询、中断与DMA"
+title: "STM32 HAL库I2C三种编程方式：查询、中断与DMA"
 date: 2026-04-19T17:31:05+08:00
 categories: [系统与性能]
 tags: [embedded, i2c, c]

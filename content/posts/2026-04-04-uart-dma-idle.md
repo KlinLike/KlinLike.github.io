@@ -1,5 +1,5 @@
 ---
-title: "STM32 UART 通信方式（二）：DMA 与 IDLE 空闲中断"
+title: "STM32 UART通信方式（二）：DMA与IDLE空闲中断"
 date: 2026-04-04T11:38:35+08:00
 categories: [系统与性能]
 tags: [embedded, uart, interrupt]

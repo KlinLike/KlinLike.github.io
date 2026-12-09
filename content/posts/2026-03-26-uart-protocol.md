@@ -1,5 +1,5 @@
 ---
-title: "UART 帧结构与16倍超采样机制"
+title: "UART帧结构与16倍超采样机制"
 date: 2026-03-26T20:28:41+08:00
 categories: [系统与性能]
 tags: [embedded, protocol, uart]

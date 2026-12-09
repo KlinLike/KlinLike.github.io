@@ -1,5 +1,5 @@
 ---
-title: "为什么要用 TE 信号驱动动画"
+title: "为什么要用TE信号驱动动画"
 date: 2026-10-17T16:31:46+08:00
 categories: [系统与性能]
 tags: [rendering, embedded, ui, performance]

@@ -1,5 +1,5 @@
 ---
-title: "从队列到信号量：计数、二值与中断里的 Give"
+title: "从队列到信号量：计数、二值与中断里的Give"
 date: 2026-10-08T20:17:19+08:00
 categories: [并发]
 tags: [concurrency, embedded, kernel, semaphore]

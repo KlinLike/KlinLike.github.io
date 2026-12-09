@@ -1,5 +1,5 @@
 ---
-title: "STM32 SysTick 笔记：LOAD/VAL/CTRL 与 udelay"
+title: "STM32 SysTick笔记：LOAD/VAL/CTRL与udelay"
 date: 2026-05-16T18:14:18+08:00
 categories: [系统与性能]
 tags: [embedded, c]
