@@ -30,7 +30,7 @@ def create_hugo_post_template():
     filename = os.path.join(posts_dir, f"{current_date}-{slug}.md")
 
     # 4. 定义 Hugo Front Matter 模板
-    # 分类选项：编程语言、并发、网络、系统与性能、软件工程、工具与流程、AI提效
+    # 分类选项：编程语言、并发、网络、系统与性能、软件工程、工具与流程、AI
     template = f"""---
 title: "在此输入标题"
 date: {full_timestamp}
@@ -48,7 +48,7 @@ draft: false
         print(f"[OK] 成功创建新文章模板: {filename}")
         print("")
         print("     请参考 TAGS.md 选择分类和标签：")
-        print("     - categories: 编程语言、并发、网络、系统与性能、软件工程、工具与流程、AI提效")
+        print("     - categories: 编程语言、并发、网络、系统与性能、软件工程、工具与流程、AI")
         print("     - tags: 使用小写字母 + 连字符，如 cpp, networking, design-pattern")
         print("")
         print(f"     本地预览: http://localhost:1313/")

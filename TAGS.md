@@ -10,7 +10,7 @@
 - `系统与性能` - Linux、内存管理、IO、性能优化
 - `软件工程` - 设计模式、架构、API设计、工程实践
 - `工具与流程` - Git、开发工具、工作流
-- `AI提效` - AI 辅助开发、Agent、Skill、Code Review 等用 AI 提升效率的实践与思考
+- `AI` - 一切 AI 相关内容：LLM 原理、AI 辅助开发、Agent、Skill、Code Review 等
 
 只有文章真正跨越领域才用多分类。
 
