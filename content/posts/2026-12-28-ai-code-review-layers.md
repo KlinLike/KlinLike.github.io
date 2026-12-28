@@ -1,8 +1,8 @@
 ---
 title: "AI写的代码要怎么做CodeReview"
 date: 2026-12-28T16:52:30+08:00
-categories: [工具与流程]
-tags: [ai, workflow, software-engineering]
+categories: [AI提效]
+tags: [ai, ai-coding, workflow]
 draft: false
 ---
 
