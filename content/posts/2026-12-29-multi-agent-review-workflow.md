@@ -25,7 +25,7 @@ draft: false
 
 这是整个设计最核心的思想。
 
-![多 Agent 审查流程：三个专项审查、汇总候选问题、按风险验证、修复后增量复审](/images/2026-12-29-review-flow.png)
+![多 Agent 审查流程：三个专项审查、汇总候选问题、按风险验证、修复后增量复审](/images/2026-12-29-review-flow.svg)
 
 ## 二、为什么需要独立审查
 
@@ -109,13 +109,13 @@ draft: false
 
 主 Agent 把这些用例合并、去重，统一操作调试盒完成测试，再把测试结果和日志共享给所有审查 Agent。
 
-![单设备下的真机补测流程：审查 Agent 提出用例，主 Agent 合并去重后统一操作调试盒](/images/2026-12-29-embedded-testing.png)
+![单设备下的真机补测流程：审查 Agent 提出用例，主 Agent 合并去重后统一操作调试盒](/images/2026-12-29-embedded-testing.svg)
 
 ## 八、用 REVIEW.md 积累项目经验
 
 我还结合自己的项目整理了一份 `REVIEW.md`。我们会复盘审查中发现的真实缺陷和误报，把有价值的经验提炼成规则，经过验证后再更新到对应的专题里。
 
-![REVIEW.md 的积累循环：真实缺陷和误报经过复盘，提炼成项目审查规则](/images/2026-12-29-review-md-loop.png)
+![REVIEW.md 的积累循环：真实缺陷和误报经过复盘，提炼成项目审查规则](/images/2026-12-29-review-md-loop.svg)
 
 `REVIEW.md` 本身是一个审查导航入口，目前包含三个专题：
 
