@@ -1,1 +1,111 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1296" viewBox="0 0 800 1296" role="img" aria-label="图 2　高风险修改下，三名审查者共用一台设备的真机补测流程" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" style="visibility: visible;"><rect width="800" height="1296" fill="#FBF1C7"></rect><g fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M400 119 L400 157" stroke="#99926F" stroke-width="1.8" data-key="S_R"></path><path d="M-7 -5 L0 0 L-7 5" transform="translate(400 158) rotate(90)" stroke="#99926F" stroke-width="2"></path><path d="M275 255 L275 273 Q275 284 264 284 L149 284 Q138 284 138 295 L138 311" stroke="#99926F" stroke-width="1.8" data-key="R_A"></path><path d="M-7 -5 L0 0 L-7 5" transform="translate(138 312) rotate(90)" stroke="#99926F" stroke-width="2"></path><path d="M400 255 L400 311" stroke="#99926F" stroke-width="1.8" data-key="R_B"></path><path d="M-7 -5 L0 0 L-7 5" transform="translate(400 312) rotate(90)" stroke="#99926F" stroke-width="2"></path><path d="M525 255 L525 273 Q525 284 536 284 L651 284 Q662 284 662 295 L662 311" stroke="#99926F" stroke-width="1.8" data-key="R_C"></path><path d="M-7 -5 L0 0 L-7 5" transform="translate(662 312) rotate(90)" stroke="#99926F" stroke-width="2"></path><path d="M138 411 L138 430 Q138 441 149 441 L293 441 Q304 441 304 452 L304 467" stroke="#99926F" stroke-width="1.8" data-key="A_Q"></path><path d="M-7 -5 L0 0 L-7 5" transform="translate(304 468) rotate(90)" stroke="#99926F" stroke-width="2"></path><path d="M400 411 L400 467" stroke="#99926F" stroke-width="1.8" data-key="B_Q"></path><path d="M-7 -5 L0 0 L-7 5" transform="translate(400 468) rotate(90)" stroke="#99926F" stroke-width="2"></path><path d="M662 411 L662 430 Q662 441 651 441 L507 441 Q496 441 496 452 L496 467" stroke="#99926F" stroke-width="1.8" data-key="C_Q"></path><path d="M-7 -5 L0 0 L-7 5" transform="translate(496 468) rotate(90)" stroke="#99926F" stroke-width="2"></path><path d="M400 545 L400 629" stroke="#99926F" stroke-width="1.8" data-key="Q_F"></path><path d="M-7 -5 L0 0 L-7 5" transform="translate(400 630) rotate(90)" stroke="#99926F" stroke-width="2"></path><path d="M400 727 L400 765" stroke="#99926F" stroke-width="1.8" data-key="F_D"></path><path d="M-7 -5 L0 0 L-7 5" transform="translate(400 766) rotate(90)" stroke="#99926F" stroke-width="2"></path><path d="M400 863 L400 901" stroke="#99926F" stroke-width="1.8" data-key="D_T"></path><path d="M-7 -5 L0 0 L-7 5" transform="translate(400 902) rotate(90)" stroke="#99926F" stroke-width="2"></path><path d="M400 999 L400 1037" stroke="#99926F" stroke-width="1.8" data-key="T_L"></path><path d="M-7 -5 L0 0 L-7 5" transform="translate(400 1038) rotate(90)" stroke="#99926F" stroke-width="2"></path><path d="M400 1135 L400 1173" stroke="#99926F" stroke-width="1.8" data-key="L_P"></path><path d="M-7 -5 L0 0 L-7 5" transform="translate(400 1174) rotate(90)" stroke="#99926F" stroke-width="2"></path><path d="M559 508 L702 508 Q713 508 713 519 L713 1213 Q713 1224 702 1224 L608 1224" stroke="#629593" stroke-width="1.8" data-key="Q_P"></path><path d="M-7 -5 L0 0 L-7 5" transform="translate(607 1224) rotate(180)" stroke="#629593" stroke-width="2"></path></g><g><rect rx="17" ry="17" y="570" height="34" fill="#FBF1C7" stroke="#578FF0" stroke-width="1.35" width="64" x="368"></rect><text x="400" y="593.5" text-anchor="middle" font-weight="600" font-size="18" fill="#286F70">需要</text><rect rx="17" ry="17" y="569" height="34" fill="#FBF1C7" stroke="#77A7A3" stroke-width="1.35" width="100" x="663"></rect><text x="713" y="592.5" text-anchor="middle" font-weight="600" font-size="18" fill="#286F70">无需补测</text></g><g><g class="node" data-key="S"><rect x="163" y="25" width="474" height="94" rx="19" ry="19" fill="#E5E4C1" stroke="#CFCBA7" stroke-width="1.45" stroke-dasharray="none"></rect><text x="400" y="64" text-anchor="middle" font-size="22" font-weight="700" fill="#286F70">主 Agent 完成开发和真机自测</text><text x="400" y="95" text-anchor="middle" font-size="18" font-weight="500" fill="#326D6D">高风险修改示例 · 仅一台调试设备</text></g><g class="node" data-key="R"><rect x="196" y="161" width="408" height="94" rx="19" ry="19" fill="#E5E4C1" stroke="#CFCBA7" stroke-width="1.45" stroke-dasharray="none"></rect><text x="400" y="200" text-anchor="middle" font-size="22" font-weight="700" fill="#286F70">主 Agent 共享测试结果和日志</text><text x="400" y="231" text-anchor="middle" font-size="18" font-weight="500" fill="#326D6D">三名审查者并行阅读代码</text></g><g class="node" data-key="A"><rect x="32" y="315" width="212" height="96" rx="19" ry="19" fill="#FAF1CD" stroke="#578FF0" stroke-width="1.45" stroke-dasharray="none"></rect><text x="138" y="355" text-anchor="middle" font-size="22" font-weight="700" fill="#286F70">审查 Agent A</text><text x="138" y="386" text-anchor="middle" font-size="18" font-weight="500" fill="#326D6D">逻辑与算法边界</text></g><g class="node" data-key="B"><rect x="276" y="315" width="248" height="96" rx="19" ry="19" fill="#FAF1CD" stroke="#578FF0" stroke-width="1.45" stroke-dasharray="none"></rect><text x="400" y="355" text-anchor="middle" font-size="22" font-weight="700" fill="#286F70">审查 Agent B</text><text x="400" y="386" text-anchor="middle" font-size="18" font-weight="500" fill="#326D6D">内存与运行稳定性</text></g><g class="node" data-key="C"><rect x="556" y="315" width="212" height="96" rx="19" ry="19" fill="#FAF1CD" stroke="#578FF0" stroke-width="1.45" stroke-dasharray="none"></rect><text x="662" y="355" text-anchor="middle" font-size="22" font-weight="700" fill="#286F70">审查 Agent C</text><text x="662" y="386" text-anchor="middle" font-size="18" font-weight="500" fill="#326D6D">功能回归与兼容性</text></g><g class="node" data-key="Q"><rect x="241" y="471" width="318" height="74" rx="19" ry="19" fill="#FBF1C7" stroke="#578FF0" stroke-width="1.75" stroke-dasharray="4 4"></rect><text x="400" y="516" text-anchor="middle" font-size="22" font-weight="700" fill="#286F70">还需要真机补测吗？</text></g><g class="node" data-key="F"><rect x="212" y="633" width="376" height="94" rx="19" ry="19" fill="#E5E4C1" stroke="#CFCBA7" stroke-width="1.45" stroke-dasharray="none"></rect><text x="400" y="672" text-anchor="middle" font-size="22" font-weight="700" fill="#286F70">审查者分别提出补测用例</text><text x="400" y="703" text-anchor="middle" font-size="18" font-weight="500" fill="#326D6D">给出操作步骤和通过条件</text></g><g class="node" data-key="D"><rect x="199" y="769" width="402" height="94" rx="19" ry="19" fill="#E5E4C1" stroke="#CFCBA7" stroke-width="1.45" stroke-dasharray="none"></rect><text x="400" y="808" text-anchor="middle" font-size="22" font-weight="700" fill="#286F70">主 Agent 合并重复用例</text><text x="400" y="839" text-anchor="middle" font-size="18" font-weight="500" fill="#326D6D">保留不同的前置条件和触发路径</text></g><g class="node" data-key="T"><rect x="200" y="905" width="400" height="94" rx="19" ry="19" fill="#E5E4C1" stroke="#CFCBA7" stroke-width="1.45" stroke-dasharray="none"></rect><text x="400" y="944" text-anchor="middle" font-size="22" font-weight="700" fill="#286F70">主 Agent 统一操作调试盒</text><text x="400" y="975" text-anchor="middle" font-size="18" font-weight="500" fill="#326D6D">在同一台设备上逐项测试</text></g><g class="node" data-key="L"><rect x="169" y="1041" width="462" height="94" rx="19" ry="19" fill="#E5E4C1" stroke="#CFCBA7" stroke-width="1.45" stroke-dasharray="none"></rect><text x="400" y="1080" text-anchor="middle" font-size="22" font-weight="700" fill="#286F70">主 Agent 共享补测结果和日志</text><text x="400" y="1111" text-anchor="middle" font-size="18" font-weight="500" fill="#326D6D">未覆盖的场景标为“未验证”</text></g><g class="node" data-key="P"><rect x="196" y="1177" width="408" height="94" rx="19" ry="19" fill="#307B76" stroke="#307B76" stroke-width="1.45" stroke-dasharray="none"></rect><text x="400" y="1216" text-anchor="middle" font-size="22" font-weight="700" fill="#FFFFFF">审查者各自核查并给出判断</text><text x="400" y="1247" text-anchor="middle" font-size="18" font-weight="500" fill="#FFFFFF">成立 · 不成立 · 证据不足</text></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1296" viewBox="0 0 800 1296" role="img" aria-label="图 2　高风险修改下，三名审查者共用一台设备的真机补测流程">
+<title>图 2　高风险修改下，三名审查者共用一台设备的真机补测流程</title>
+<style>:root{--bg:#fff;--fg:#2c3e50;--fg2:#707070;--line:#95a5a6;--nbg:#f5f5fa;--nstroke:#c9d0d8;
+--accent:#34495e;--accent-t:#fff;--blue:#0177b8;--green:#8ea885;--rose:#df7988;--amber:#ffb900;--purple:#6b69d6;
+--tint:.13;--seg-t:#1f2d3a}
+@media (prefers-color-scheme:dark){:root{--bg:#424242;--fg:#ecf0f1;--fg2:rgba(255,255,255,.72);--line:#a3adb5;
+--nbg:#4f4f4f;--nstroke:#707070;--accent:#ecf0f1;--accent-t:#2b2b2b;--blue:#5db4ea;--green:#a8c39d;
+--rose:#ef9aa8;--amber:#ffcb47;--purple:#a3a1f2;--tint:.22}}
+svg{font-family:"IBM Plex Mono","IBM Plex Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei UI","Microsoft YaHei","Noto Sans CJK SC","Noto Sans SC","Source Han Sans SC","WenQuanYi Micro Hei",sans-serif}
+.bg{fill:var(--bg)}
+text{fill:var(--fg);dominant-baseline:central}
+.tt{font-size:17px;font-weight:700}
+.st{font-size:14.5px;fill:var(--fg2)}
+.h1{font-size:19px;font-weight:700}
+.h2{font-size:14px;fill:var(--fg2)}
+.sm{font-size:13px;fill:var(--fg2)}
+.nt{font-size:14.5px}
+.bd{font-weight:700}
+.cd{font-family:"IBM Plex Mono",Consolas,"Cascadia Mono",Menlo,Monaco,"DejaVu Sans Mono","Liberation Mono","IBM Plex Sans SC","PingFang SC","Microsoft YaHei",monospace;font-size:.93em}
+.mono{font-family:"IBM Plex Mono",Consolas,"Cascadia Mono",Menlo,Monaco,"DejaVu Sans Mono","Liberation Mono","IBM Plex Sans SC","PingFang SC","Microsoft YaHei",monospace}
+.on-accent text,text.on-accent{fill:var(--accent-t)}
+.node{fill:var(--nbg);stroke:var(--nstroke);stroke-width:1.5}
+.accent{fill:var(--accent);stroke:var(--accent);stroke-width:1.5}
+.decision{fill:var(--bg);stroke:var(--accent);stroke-width:1.5;stroke-dasharray:5 4}
+.note{fill:var(--amber);fill-opacity:var(--tint);stroke:var(--amber);stroke-width:1.2}
+.blue{fill:var(--blue);fill-opacity:var(--tint);stroke:var(--blue);stroke-width:1.5}
+.green{fill:var(--green);fill-opacity:var(--tint);stroke:var(--green);stroke-width:1.5}
+.rose{fill:var(--rose);fill-opacity:var(--tint);stroke:var(--rose);stroke-width:1.5}
+.amber{fill:var(--amber);fill-opacity:var(--tint);stroke:var(--amber);stroke-width:1.5}
+.purple{fill:var(--purple);fill-opacity:var(--tint);stroke:var(--purple);stroke-width:1.5}
+.hl{fill:var(--blue);fill-opacity:var(--tint);stroke:none}
+.pill{fill:var(--bg);stroke:var(--nstroke);stroke-width:1.3}
+.pill.hi{stroke:var(--blue)}
+.ct{fill:none;stroke:var(--nstroke);stroke-width:1.5;stroke-dasharray:2 5;stroke-linecap:round}
+.ed{fill:none;stroke:var(--line);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ed.dash{stroke-dasharray:6 5}
+.ed.hi{stroke:var(--blue)}
+.ed.e-blue{stroke:var(--blue)}.ed.e-green{stroke:var(--green)}.ed.e-rose{stroke:var(--rose)}.ed.e-amber{stroke:var(--amber)}
+.ah{fill:var(--line);stroke:none}
+.ah.hi,.ah.e-blue{fill:var(--blue)}.ah.e-green{fill:var(--green)}.ah.e-rose{fill:var(--rose)}.ah.e-amber{fill:var(--amber)}
+.lb{fill:var(--bg);stroke:none}
+.ll{stroke:var(--nstroke);stroke-width:1.5;stroke-dasharray:6 6;fill:none}
+.tick{stroke:var(--nstroke);stroke-width:1;stroke-dasharray:3 4;fill:none}
+.axis{stroke:var(--line);stroke-width:1.2;fill:none}
+.seg{stroke:none}
+.seg-blue{fill:#7fb8e0}.seg-green{fill:#a6c79a}.seg-amber{fill:#ffcd57}.seg-gray{fill:#cfd5da}.seg-rose{fill:#efa4b0}
+text.seg-t{fill:var(--seg-t);font-size:14px;font-weight:700}</style>
+<rect class="bg" width="800" height="1296"/>
+<path class="ed" d="M400 119 L400 157"/>
+<path class="ah" d="M0 0 L-9 -5 L-9 5 Z" transform="translate(400 158) rotate(90)"/>
+<path class="ed" d="M275 255 L275 273 Q275 284 264 284 L149 284 Q138 284 138 295 L138 311"/>
+<path class="ah" d="M0 0 L-9 -5 L-9 5 Z" transform="translate(138 312) rotate(90)"/>
+<path class="ed" d="M400 255 L400 311"/>
+<path class="ah" d="M0 0 L-9 -5 L-9 5 Z" transform="translate(400 312) rotate(90)"/>
+<path class="ed" d="M525 255 L525 273 Q525 284 536 284 L651 284 Q662 284 662 295 L662 311"/>
+<path class="ah" d="M0 0 L-9 -5 L-9 5 Z" transform="translate(662 312) rotate(90)"/>
+<path class="ed" d="M138 411 L138 430 Q138 441 149 441 L293 441 Q304 441 304 452 L304 467"/>
+<path class="ah" d="M0 0 L-9 -5 L-9 5 Z" transform="translate(304 468) rotate(90)"/>
+<path class="ed" d="M400 411 L400 467"/>
+<path class="ah" d="M0 0 L-9 -5 L-9 5 Z" transform="translate(400 468) rotate(90)"/>
+<path class="ed" d="M662 411 L662 430 Q662 441 651 441 L507 441 Q496 441 496 452 L496 467"/>
+<path class="ah" d="M0 0 L-9 -5 L-9 5 Z" transform="translate(496 468) rotate(90)"/>
+<path class="ed" d="M400 545 L400 629"/>
+<path class="ah" d="M0 0 L-9 -5 L-9 5 Z" transform="translate(400 630) rotate(90)"/>
+<path class="ed" d="M400 727 L400 765"/>
+<path class="ah" d="M0 0 L-9 -5 L-9 5 Z" transform="translate(400 766) rotate(90)"/>
+<path class="ed" d="M400 863 L400 901"/>
+<path class="ah" d="M0 0 L-9 -5 L-9 5 Z" transform="translate(400 902) rotate(90)"/>
+<path class="ed" d="M400 999 L400 1037"/>
+<path class="ah" d="M0 0 L-9 -5 L-9 5 Z" transform="translate(400 1038) rotate(90)"/>
+<path class="ed" d="M400 1135 L400 1173"/>
+<path class="ah" d="M0 0 L-9 -5 L-9 5 Z" transform="translate(400 1174) rotate(90)"/>
+<path class="ed hi" d="M559 508 L702 508 Q713 508 713 519 L713 1213 Q713 1224 702 1224 L608 1224"/>
+<path class="ah hi" d="M0 0 L-9 -5 L-9 5 Z" transform="translate(607 1224) rotate(180)"/>
+<rect class="node" x="163" y="25" width="474" height="94" rx="14"/>
+<text class="tt" x="400" y="61" text-anchor="middle" style="font-size:18px">主 Agent 完成开发和真机自测</text>
+<text class="st" x="400" y="85" text-anchor="middle" style="font-size:15px">高风险修改示例 · 仅一台调试设备</text>
+<rect class="node" x="196" y="161" width="408" height="94" rx="14"/>
+<text class="tt" x="400" y="197" text-anchor="middle" style="font-size:18px">主 Agent 共享测试结果和日志</text>
+<text class="st" x="400" y="221" text-anchor="middle" style="font-size:15px">三名审查者并行阅读代码</text>
+<rect class="blue" x="32" y="315" width="212" height="96" rx="14"/>
+<text class="tt" x="138" y="352" text-anchor="middle" style="font-size:18px">审查 Agent A</text>
+<text class="st" x="138" y="376" text-anchor="middle" style="font-size:15px">逻辑与算法边界</text>
+<rect class="blue" x="276" y="315" width="248" height="96" rx="14"/>
+<text class="tt" x="400" y="352" text-anchor="middle" style="font-size:18px">审查 Agent B</text>
+<text class="st" x="400" y="376" text-anchor="middle" style="font-size:15px">内存与运行稳定性</text>
+<rect class="blue" x="556" y="315" width="212" height="96" rx="14"/>
+<text class="tt" x="662" y="352" text-anchor="middle" style="font-size:18px">审查 Agent C</text>
+<text class="st" x="662" y="376" text-anchor="middle" style="font-size:15px">功能回归与兼容性</text>
+<rect class="decision" x="241" y="471" width="318" height="74" rx="14"/>
+<text class="tt" x="400" y="508" text-anchor="middle" style="font-size:18px">还需要真机补测吗？</text>
+<rect class="node" x="212" y="633" width="376" height="94" rx="14"/>
+<text class="tt" x="400" y="669" text-anchor="middle" style="font-size:18px">审查者分别提出补测用例</text>
+<text class="st" x="400" y="693" text-anchor="middle" style="font-size:15px">给出操作步骤和通过条件</text>
+<rect class="node" x="199" y="769" width="402" height="94" rx="14"/>
+<text class="tt" x="400" y="805" text-anchor="middle" style="font-size:18px">主 Agent 合并重复用例</text>
+<text class="st" x="400" y="829" text-anchor="middle" style="font-size:15px">保留不同的前置条件和触发路径</text>
+<rect class="node" x="200" y="905" width="400" height="94" rx="14"/>
+<text class="tt" x="400" y="941" text-anchor="middle" style="font-size:18px">主 Agent 统一操作调试盒</text>
+<text class="st" x="400" y="965" text-anchor="middle" style="font-size:15px">在同一台设备上逐项测试</text>
+<rect class="node" x="169" y="1041" width="462" height="94" rx="14"/>
+<text class="tt" x="400" y="1077" text-anchor="middle" style="font-size:18px">主 Agent 共享补测结果和日志</text>
+<text class="st" x="400" y="1101" text-anchor="middle" style="font-size:15px">未覆盖的场景标为“未验证”</text>
+<rect class="accent" x="196" y="1177" width="408" height="94" rx="14"/>
+<text class="tt on-accent" x="400" y="1213" text-anchor="middle" style="font-size:18px">审查者各自核查并给出判断</text>
+<text class="st on-accent" x="400" y="1237" text-anchor="middle" style="font-size:15px">成立 · 不成立 · 证据不足</text>
+<rect class="pill" x="368" y="570" width="64" height="34" rx="17"/>
+<text class="tt" x="400" y="587" text-anchor="middle" style="font-size:15px">需要</text>
+<rect class="pill hi" x="663" y="569" width="100" height="34" rx="17"/>
+<text class="tt" x="713" y="586" text-anchor="middle" style="font-size:15px">无需补测</text>
+</svg>

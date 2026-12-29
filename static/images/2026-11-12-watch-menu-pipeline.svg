@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="376" viewBox="0 0 880 376" role="img" aria-label="原流水线时间轴：两块整帧缓存交替，每一轮都要对齐 TE，平均 1.5 个 TE 出一帧，约 40fps">
+<title>原流水线时间轴：两块整帧缓存交替，每一轮都要对齐 TE，平均 1.5 个 TE 出一帧，约 40fps</title>
+<style>:root{--bg:#fff;--fg:#2c3e50;--fg2:#707070;--line:#95a5a6;--nbg:#f5f5fa;--nstroke:#c9d0d8;
+--accent:#34495e;--accent-t:#fff;--blue:#0177b8;--green:#8ea885;--rose:#df7988;--amber:#ffb900;--purple:#6b69d6;
+--tint:.13;--seg-t:#1f2d3a}
+@media (prefers-color-scheme:dark){:root{--bg:#424242;--fg:#ecf0f1;--fg2:rgba(255,255,255,.72);--line:#a3adb5;
+--nbg:#4f4f4f;--nstroke:#707070;--accent:#ecf0f1;--accent-t:#2b2b2b;--blue:#5db4ea;--green:#a8c39d;
+--rose:#ef9aa8;--amber:#ffcb47;--purple:#a3a1f2;--tint:.22}}
+svg{font-family:"IBM Plex Mono","IBM Plex Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei UI","Microsoft YaHei","Noto Sans CJK SC","Noto Sans SC","Source Han Sans SC","WenQuanYi Micro Hei",sans-serif}
+.bg{fill:var(--bg)}
+text{fill:var(--fg);dominant-baseline:central}
+.tt{font-size:17px;font-weight:700}
+.st{font-size:14.5px;fill:var(--fg2)}
+.h1{font-size:19px;font-weight:700}
+.h2{font-size:14px;fill:var(--fg2)}
+.sm{font-size:13px;fill:var(--fg2)}
+.nt{font-size:14.5px}
+.bd{font-weight:700}
+.cd{font-family:"IBM Plex Mono",Consolas,"Cascadia Mono",Menlo,Monaco,"DejaVu Sans Mono","Liberation Mono","IBM Plex Sans SC","PingFang SC","Microsoft YaHei",monospace;font-size:.93em}
+.mono{font-family:"IBM Plex Mono",Consolas,"Cascadia Mono",Menlo,Monaco,"DejaVu Sans Mono","Liberation Mono","IBM Plex Sans SC","PingFang SC","Microsoft YaHei",monospace}
+.on-accent text,text.on-accent{fill:var(--accent-t)}
+.node{fill:var(--nbg);stroke:var(--nstroke);stroke-width:1.5}
+.accent{fill:var(--accent);stroke:var(--accent);stroke-width:1.5}
+.decision{fill:var(--bg);stroke:var(--accent);stroke-width:1.5;stroke-dasharray:5 4}
+.note{fill:var(--amber);fill-opacity:var(--tint);stroke:var(--amber);stroke-width:1.2}
+.blue{fill:var(--blue);fill-opacity:var(--tint);stroke:var(--blue);stroke-width:1.5}
+.green{fill:var(--green);fill-opacity:var(--tint);stroke:var(--green);stroke-width:1.5}
+.rose{fill:var(--rose);fill-opacity:var(--tint);stroke:var(--rose);stroke-width:1.5}
+.amber{fill:var(--amber);fill-opacity:var(--tint);stroke:var(--amber);stroke-width:1.5}
+.purple{fill:var(--purple);fill-opacity:var(--tint);stroke:var(--purple);stroke-width:1.5}
+.hl{fill:var(--blue);fill-opacity:var(--tint);stroke:none}
+.pill{fill:var(--bg);stroke:var(--nstroke);stroke-width:1.3}
+.pill.hi{stroke:var(--blue)}
+.ct{fill:none;stroke:var(--nstroke);stroke-width:1.5;stroke-dasharray:2 5;stroke-linecap:round}
+.ed{fill:none;stroke:var(--line);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ed.dash{stroke-dasharray:6 5}
+.ed.hi{stroke:var(--blue)}
+.ed.e-blue{stroke:var(--blue)}.ed.e-green{stroke:var(--green)}.ed.e-rose{stroke:var(--rose)}.ed.e-amber{stroke:var(--amber)}
+.ah{fill:var(--line);stroke:none}
+.ah.hi,.ah.e-blue{fill:var(--blue)}.ah.e-green{fill:var(--green)}.ah.e-rose{fill:var(--rose)}.ah.e-amber{fill:var(--amber)}
+.lb{fill:var(--bg);stroke:none}
+.ll{stroke:var(--nstroke);stroke-width:1.5;stroke-dasharray:6 6;fill:none}
+.tick{stroke:var(--nstroke);stroke-width:1;stroke-dasharray:3 4;fill:none}
+.axis{stroke:var(--line);stroke-width:1.2;fill:none}
+.seg{stroke:none}
+.seg-blue{fill:#7fb8e0}.seg-green{fill:#a6c79a}.seg-amber{fill:#ffcd57}.seg-gray{fill:#cfd5da}.seg-rose{fill:#efa4b0}
+text.seg-t{fill:var(--seg-t);font-size:14px;font-weight:700}</style>
+<rect class="bg" width="880" height="376"/>
+<text class="h1" x="24" y="34">原流水线：两块整帧缓存，每一轮都要对齐 TE</text>
+<text class="h2" x="24" y="66">一块缓存的一轮 = 推屏 19.5 + UI 构建 3.5 + GPU 合成 19 = 42ms，</text>
+<text class="h2" x="24" y="88">超过 2 个 TE（33.4ms），只能等到第 3 个 TE 才开始推屏。</text>
+<path class="tick" d="M172.1 150 L172.1 276"/>
+<text class="sm" x="172.1" y="136" text-anchor="middle">TE</text>
+<path class="tick" d="M277.3 150 L277.3 276"/>
+<text class="sm" x="277.3" y="136" text-anchor="middle">TE</text>
+<path class="tick" d="M382.6 150 L382.6 276"/>
+<text class="sm" x="382.6" y="136" text-anchor="middle">TE</text>
+<path class="tick" d="M487.8 150 L487.8 276"/>
+<text class="sm" x="487.8" y="136" text-anchor="middle">TE</text>
+<path class="tick" d="M593.1 150 L593.1 276"/>
+<text class="sm" x="593.1" y="136" text-anchor="middle">TE</text>
+<path class="tick" d="M698.3 150 L698.3 276"/>
+<text class="sm" x="698.3" y="136" text-anchor="middle">TE</text>
+<path class="tick" d="M803.6 150 L803.6 276"/>
+<text class="sm" x="803.6" y="136" text-anchor="middle">TE</text>
+<text class="tt" x="24" y="177">整帧缓存 1</text>
+<rect class="seg seg-gray" x="150.6" y="156" width="20.9" height="42" rx="6"/>
+<rect class="seg seg-amber" x="172.7" y="156" width="121.9" height="42" rx="6"/>
+<text class="seg-t" x="233.7" y="177" text-anchor="middle">推屏</text>
+<rect class="seg seg-blue" x="295.8" y="156" width="20.9" height="42" rx="6"/>
+<text class="seg-t" x="306.3" y="177" text-anchor="middle">UI</text>
+<rect class="seg seg-green" x="317.9" y="156" width="118.8" height="42" rx="6"/>
+<text class="seg-t" x="377.3" y="177" text-anchor="middle">GPU 合成</text>
+<rect class="seg seg-gray" x="437.9" y="156" width="49.3" height="42" rx="6"/>
+<text class="seg-t" x="462.6" y="177" text-anchor="middle">等 TE</text>
+<rect class="seg seg-amber" x="488.4" y="156" width="121.9" height="42" rx="6"/>
+<text class="seg-t" x="549.4" y="177" text-anchor="middle">推屏</text>
+<rect class="seg seg-blue" x="611.6" y="156" width="20.9" height="42" rx="6"/>
+<text class="seg-t" x="622" y="177" text-anchor="middle">UI</text>
+<rect class="seg seg-green" x="633.7" y="156" width="118.8" height="42" rx="6"/>
+<text class="seg-t" x="693.1" y="177" text-anchor="middle">GPU 合成</text>
+<rect class="seg seg-gray" x="753.7" y="156" width="49.3" height="42" rx="6"/>
+<text class="seg-t" x="778.3" y="177" text-anchor="middle">等 TE</text>
+<rect class="seg seg-amber" x="804.2" y="156" width="51.2" height="42" rx="6"/>
+<text class="seg-t" x="829.8" y="177" text-anchor="middle">推屏</text>
+<text class="tt" x="24" y="247">整帧缓存 2</text>
+<rect class="seg seg-green" x="150.6" y="226" width="118.8" height="42" rx="6"/>
+<text class="seg-t" x="210" y="247" text-anchor="middle">GPU 合成</text>
+<rect class="seg seg-gray" x="270.6" y="226" width="24.1" height="42" rx="6"/>
+<rect class="seg seg-amber" x="295.8" y="226" width="121.9" height="42" rx="6"/>
+<text class="seg-t" x="356.8" y="247" text-anchor="middle">推屏</text>
+<rect class="seg seg-blue" x="441.1" y="226" width="20.9" height="42" rx="6"/>
+<text class="seg-t" x="451.5" y="247" text-anchor="middle">UI</text>
+<rect class="seg seg-green" x="463.2" y="226" width="118.8" height="42" rx="6"/>
+<text class="seg-t" x="522.6" y="247" text-anchor="middle">GPU 合成</text>
+<rect class="seg seg-gray" x="583.2" y="226" width="27.2" height="42" rx="6"/>
+<rect class="seg seg-amber" x="611.6" y="226" width="121.9" height="42" rx="6"/>
+<text class="seg-t" x="672.6" y="247" text-anchor="middle">推屏</text>
+<rect class="seg seg-blue" x="756.8" y="226" width="20.9" height="42" rx="6"/>
+<text class="seg-t" x="767.3" y="247" text-anchor="middle">UI</text>
+<rect class="seg seg-green" x="778.9" y="226" width="76.5" height="42" rx="6"/>
+<text class="seg-t" x="817.2" y="247" text-anchor="middle">GPU 合成</text>
+<rect class="seg seg-blue" x="24" y="308" width="16" height="16" rx="4"/>
+<text class="nt" x="48" y="316">UI 构建</text>
+<rect class="seg seg-green" x="127.5" y="308" width="16" height="16" rx="4"/>
+<text class="nt" x="151.5" y="316">GPU 合成，写这块整帧缓存</text>
+<rect class="seg seg-gray" x="355.6" y="308" width="16" height="16" rx="4"/>
+<text class="nt" x="379.6" y="316">合成完了，空等下一个 TE</text>
+<rect class="seg seg-amber" x="575.1" y="308" width="16" height="16" rx="4"/>
+<text class="nt" x="599.1" y="316">推屏，读这块整帧缓存</text>
+<text class="tt" x="24" y="350" style="font-size:15px">两块缓存交替，平均 1.5 个 TE 才出一帧，约 40fps。GPU 必须等整块缓存推完才能开始写下一帧。</text>
+</svg>

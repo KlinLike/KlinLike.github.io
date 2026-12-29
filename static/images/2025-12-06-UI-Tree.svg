@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="856" height="868" viewBox="0 0 856 868" role="img" aria-label="UI树指针结构图：mainPage 包含 titlePage 和 scrollPage，页面通过 head/tail 管理子控件的双向链表">
+<title>UI树指针结构图：mainPage 包含 titlePage 和 scrollPage，页面通过 head/tail 管理子控件的双向链表</title>
+<style>:root{--bg:#fff;--fg:#2c3e50;--fg2:#707070;--line:#95a5a6;--nbg:#f5f5fa;--nstroke:#c9d0d8;
+--accent:#34495e;--accent-t:#fff;--blue:#0177b8;--green:#8ea885;--rose:#df7988;--amber:#ffb900;--purple:#6b69d6;
+--tint:.13;--seg-t:#1f2d3a}
+@media (prefers-color-scheme:dark){:root{--bg:#424242;--fg:#ecf0f1;--fg2:rgba(255,255,255,.72);--line:#a3adb5;
+--nbg:#4f4f4f;--nstroke:#707070;--accent:#ecf0f1;--accent-t:#2b2b2b;--blue:#5db4ea;--green:#a8c39d;
+--rose:#ef9aa8;--amber:#ffcb47;--purple:#a3a1f2;--tint:.22}}
+svg{font-family:"IBM Plex Mono","IBM Plex Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei UI","Microsoft YaHei","Noto Sans CJK SC","Noto Sans SC","Source Han Sans SC","WenQuanYi Micro Hei",sans-serif}
+.bg{fill:var(--bg)}
+text{fill:var(--fg);dominant-baseline:central}
+.tt{font-size:17px;font-weight:700}
+.st{font-size:14.5px;fill:var(--fg2)}
+.h1{font-size:19px;font-weight:700}
+.h2{font-size:14px;fill:var(--fg2)}
+.sm{font-size:13px;fill:var(--fg2)}
+.nt{font-size:14.5px}
+.bd{font-weight:700}
+.cd{font-family:"IBM Plex Mono",Consolas,"Cascadia Mono",Menlo,Monaco,"DejaVu Sans Mono","Liberation Mono","IBM Plex Sans SC","PingFang SC","Microsoft YaHei",monospace;font-size:.93em}
+.mono{font-family:"IBM Plex Mono",Consolas,"Cascadia Mono",Menlo,Monaco,"DejaVu Sans Mono","Liberation Mono","IBM Plex Sans SC","PingFang SC","Microsoft YaHei",monospace}
+.on-accent text,text.on-accent{fill:var(--accent-t)}
+.node{fill:var(--nbg);stroke:var(--nstroke);stroke-width:1.5}
+.accent{fill:var(--accent);stroke:var(--accent);stroke-width:1.5}
+.decision{fill:var(--bg);stroke:var(--accent);stroke-width:1.5;stroke-dasharray:5 4}
+.note{fill:var(--amber);fill-opacity:var(--tint);stroke:var(--amber);stroke-width:1.2}
+.blue{fill:var(--blue);fill-opacity:var(--tint);stroke:var(--blue);stroke-width:1.5}
+.green{fill:var(--green);fill-opacity:var(--tint);stroke:var(--green);stroke-width:1.5}
+.rose{fill:var(--rose);fill-opacity:var(--tint);stroke:var(--rose);stroke-width:1.5}
+.amber{fill:var(--amber);fill-opacity:var(--tint);stroke:var(--amber);stroke-width:1.5}
+.purple{fill:var(--purple);fill-opacity:var(--tint);stroke:var(--purple);stroke-width:1.5}
+.hl{fill:var(--blue);fill-opacity:var(--tint);stroke:none}
+.pill{fill:var(--bg);stroke:var(--nstroke);stroke-width:1.3}
+.pill.hi{stroke:var(--blue)}
+.ct{fill:none;stroke:var(--nstroke);stroke-width:1.5;stroke-dasharray:2 5;stroke-linecap:round}
+.ed{fill:none;stroke:var(--line);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ed.dash{stroke-dasharray:6 5}
+.ed.hi{stroke:var(--blue)}
+.ed.e-blue{stroke:var(--blue)}.ed.e-green{stroke:var(--green)}.ed.e-rose{stroke:var(--rose)}.ed.e-amber{stroke:var(--amber)}
+.ah{fill:var(--line);stroke:none}
+.ah.hi,.ah.e-blue{fill:var(--blue)}.ah.e-green{fill:var(--green)}.ah.e-rose{fill:var(--rose)}.ah.e-amber{fill:var(--amber)}
+.lb{fill:var(--bg);stroke:none}
+.ll{stroke:var(--nstroke);stroke-width:1.5;stroke-dasharray:6 6;fill:none}
+.tick{stroke:var(--nstroke);stroke-width:1;stroke-dasharray:3 4;fill:none}
+.axis{stroke:var(--line);stroke-width:1.2;fill:none}
+.seg{stroke:none}
+.seg-blue{fill:#7fb8e0}.seg-green{fill:#a6c79a}.seg-amber{fill:#ffcd57}.seg-gray{fill:#cfd5da}.seg-rose{fill:#efa4b0}
+text.seg-t{fill:var(--seg-t);font-size:14px;font-weight:700}</style>
+<rect class="bg" width="856" height="868"/>
+<rect class="ct" x="12" y="12" width="452" height="196" rx="16"/>
+<text class="h2 bd" x="30" y="32">类型定义</text>
+<rect class="blue" x="36" y="44" width="190" height="152" rx="10"/>
+<path class="ed" d="M36 78 L226 78" style="stroke-width:1.2"/>
+<text class="tt" x="131" y="61" text-anchor="middle" style="font-size:15.5px">UIBase</text>
+<text class="mono" x="50" y="95" style="font-size:13.5px">parent : Page*</text>
+<text class="mono" x="50" y="123" style="font-size:13.5px">next : UIBase*</text>
+<text class="mono" x="50" y="151" style="font-size:13.5px">prev : UIBase*</text>
+<text class="mono" x="50" y="179" style="font-size:13.5px">isPage : bool</text>
+<rect class="green" x="250" y="44" width="190" height="152" rx="10"/>
+<path class="ed" d="M250 78 L440 78" style="stroke-width:1.2"/>
+<text class="tt" x="345" y="61" text-anchor="middle" style="font-size:15.5px">Page</text>
+<text class="mono" x="264" y="95" style="font-size:13.5px">UIBase : (Base)</text>
+<text class="mono" x="264" y="123" style="font-size:13.5px">head : UIBase*</text>
+<text class="mono" x="264" y="151" style="font-size:13.5px">tail : UIBase*</text>
+<text class="mono" x="264" y="179" style="font-size:13.5px">win : Win*</text>
+<rect class="ct" x="12" y="232" width="832" height="612" rx="16"/>
+<text class="h2 bd" x="30" y="252">对象实例（高亮行是继承自 UIBase 的字段）</text>
+<rect class="green" x="36" y="276" width="190" height="236" rx="10"/>
+<path class="ed" d="M36 310 L226 310" style="stroke-width:1.2"/>
+<text class="tt" x="131" y="293" text-anchor="middle" style="font-size:15.5px">mainPage (Page)</text>
+<rect class="hl" x="40" y="314" width="182" height="26" rx="5"/>
+<text class="mono" x="50" y="327" style="font-size:13.5px">parent = NULL</text>
+<rect class="hl" x="40" y="342" width="182" height="26" rx="5"/>
+<text class="mono" x="50" y="355" style="font-size:13.5px">next = NULL</text>
+<rect class="hl" x="40" y="370" width="182" height="26" rx="5"/>
+<text class="mono" x="50" y="383" style="font-size:13.5px">prev = NULL</text>
+<rect class="hl" x="40" y="398" width="182" height="26" rx="5"/>
+<text class="mono" x="50" y="411" style="font-size:13.5px">isPage = TRUE</text>
+<text class="mono" x="50" y="439" style="font-size:13.5px">head</text>
+<text class="mono" x="50" y="467" style="font-size:13.5px">tail</text>
+<text class="mono" x="50" y="495" style="font-size:13.5px">win = (Win)</text>
+<rect class="green" x="300" y="276" width="190" height="208" rx="10"/>
+<path class="ed" d="M300 310 L490 310" style="stroke-width:1.2"/>
+<text class="tt" x="395" y="293" text-anchor="middle" style="font-size:15.5px">titlePage (Page)</text>
+<rect class="hl" x="304" y="314" width="182" height="26" rx="5"/>
+<text class="mono" x="314" y="327" style="font-size:13.5px">parent = mainPage</text>
+<rect class="hl" x="304" y="342" width="182" height="26" rx="5"/>
+<text class="mono" x="314" y="355" style="font-size:13.5px">next</text>
+<rect class="hl" x="304" y="370" width="182" height="26" rx="5"/>
+<text class="mono" x="314" y="383" style="font-size:13.5px">prev = NULL</text>
+<rect class="hl" x="304" y="398" width="182" height="26" rx="5"/>
+<text class="mono" x="314" y="411" style="font-size:13.5px">isPage = TRUE</text>
+<text class="mono" x="314" y="439" style="font-size:13.5px">head</text>
+<text class="mono" x="314" y="467" style="font-size:13.5px">tail</text>
+<rect class="green" x="300" y="514" width="190" height="208" rx="10"/>
+<path class="ed" d="M300 548 L490 548" style="stroke-width:1.2"/>
+<text class="tt" x="395" y="531" text-anchor="middle" style="font-size:15.5px">scrollPage (Page)</text>
+<rect class="hl" x="304" y="552" width="182" height="26" rx="5"/>
+<text class="mono" x="314" y="565" style="font-size:13.5px">parent = mainPage</text>
+<rect class="hl" x="304" y="580" width="182" height="26" rx="5"/>
+<text class="mono" x="314" y="593" style="font-size:13.5px">next = NULL</text>
+<rect class="hl" x="304" y="608" width="182" height="26" rx="5"/>
+<text class="mono" x="314" y="621" style="font-size:13.5px">prev</text>
+<rect class="hl" x="304" y="636" width="182" height="26" rx="5"/>
+<text class="mono" x="314" y="649" style="font-size:13.5px">isPage = TRUE</text>
+<text class="mono" x="314" y="677" style="font-size:13.5px">head</text>
+<text class="mono" x="314" y="705" style="font-size:13.5px">tail</text>
+<rect class="blue" x="580" y="266" width="200" height="124" rx="10"/>
+<path class="ed" d="M580 300 L780 300" style="stroke-width:1.2"/>
+<text class="tt" x="680" y="283" text-anchor="middle" style="font-size:15.5px">backBtn (Btn)</text>
+<rect class="hl" x="584" y="304" width="192" height="26" rx="5"/>
+<text class="mono" x="594" y="317" style="font-size:13.5px">parent = titlePage</text>
+<text class="mono" x="594" y="345" style="font-size:13.5px">next</text>
+<text class="mono" x="594" y="373" style="font-size:13.5px">prev = NULL</text>
+<rect class="blue" x="580" y="414" width="200" height="124" rx="10"/>
+<path class="ed" d="M580 448 L780 448" style="stroke-width:1.2"/>
+<text class="tt" x="680" y="431" text-anchor="middle" style="font-size:15.5px">titleText (Text)</text>
+<rect class="hl" x="584" y="452" width="192" height="26" rx="5"/>
+<text class="mono" x="594" y="465" style="font-size:13.5px">parent = titlePage</text>
+<text class="mono" x="594" y="493" style="font-size:13.5px">next = NULL</text>
+<text class="mono" x="594" y="521" style="font-size:13.5px">prev</text>
+<rect class="blue" x="580" y="562" width="200" height="124" rx="10"/>
+<path class="ed" d="M580 596 L780 596" style="stroke-width:1.2"/>
+<text class="tt" x="680" y="579" text-anchor="middle" style="font-size:15.5px">Btn</text>
+<rect class="hl" x="584" y="600" width="192" height="26" rx="5"/>
+<text class="mono" x="594" y="613" style="font-size:13.5px">parent = scrollPage</text>
+<text class="mono" x="594" y="641" style="font-size:13.5px">next</text>
+<text class="mono" x="594" y="669" style="font-size:13.5px">prev = NULL</text>
+<rect class="blue" x="580" y="710" width="200" height="124" rx="10"/>
+<path class="ed" d="M580 744 L780 744" style="stroke-width:1.2"/>
+<text class="tt" x="680" y="727" text-anchor="middle" style="font-size:15.5px">Btn</text>
+<rect class="hl" x="584" y="748" width="192" height="26" rx="5"/>
+<text class="mono" x="594" y="761" style="font-size:13.5px">parent = scrollPage</text>
+<text class="mono" x="594" y="789" style="font-size:13.5px">next = NULL</text>
+<text class="mono" x="594" y="817" style="font-size:13.5px">prev</text>
+<path class="ed hi" d="M226 439 L246 439 Q256 439 256 429 L256 303 Q256 293 266 293 L292 293"/>
+<path class="ah hi" d="M300 293 L291 298 L291 288 Z"/>
+<path class="ed hi" d="M226 467 L260 467 Q270 467 270 477 L270 521 Q270 531 280 531 L292 531"/>
+<path class="ah hi" d="M300 531 L291 536 L291 526 Z"/>
+<path class="ed hi" d="M490 439 L512 439 Q522 439 522 429 L522 293 Q522 283 532 283 L572 283"/>
+<path class="ah hi" d="M580 283 L571 288 L571 278 Z"/>
+<path class="ed hi" d="M490 467 L542 467 Q552 467 552 457 L552 441 Q552 431 562 431 L572 431"/>
+<path class="ah hi" d="M580 431 L571 436 L571 426 Z"/>
+<path class="ed hi" d="M490 677 L512 677 Q522 677 522 667 L522 589 Q522 579 532 579 L572 579"/>
+<path class="ah hi" d="M580 579 L571 584 L571 574 Z"/>
+<path class="ed hi" d="M490 705 L542 705 Q552 705 552 715 L552 717 Q552 727 562 727 L572 727"/>
+<path class="ah hi" d="M580 727 L571 732 L571 722 Z"/>
+<path class="ed e-green" d="M780 345 L789 345 Q798 345 798 354 L798 426 Q798 431 793 431 L788 431"/>
+<path class="ah e-green" d="M780 431 L789 426 L789 436 Z"/>
+<path class="ed e-rose" d="M780 521 L812 521 Q822 521 822 511 L822 293 Q822 283 812 283 L788 283"/>
+<path class="ah e-rose" d="M780 283 L789 278 L789 288 Z"/>
+<path class="ed e-green" d="M780 641 L789 641 Q798 641 798 650 L798 722 Q798 727 793 727 L788 727"/>
+<path class="ah e-green" d="M780 727 L789 722 L789 732 Z"/>
+<path class="ed e-rose" d="M780 817 L812 817 Q822 817 822 807 L822 589 Q822 579 812 579 L788 579"/>
+<path class="ah e-rose" d="M780 579 L789 574 L789 584 Z"/>
+</svg>

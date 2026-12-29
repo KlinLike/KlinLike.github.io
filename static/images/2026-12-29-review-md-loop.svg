@@ -1,1 +1,110 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="914" viewBox="0 0 800 914" role="img" aria-label="图 3　从审查复盘到 REVIEW.md 专题规则的更新流程" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" style="visibility: visible;"><rect width="800" height="914" fill="#FBF1C7"></rect><g fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M284 119 L284 138 Q284 149 273 149 L159 149 Q148 149 148 160 L148 176" stroke="#99926F" stroke-width="1.8" data-key="S_A"></path><path d="M-7 -5 L0 0 L-7 5" transform="translate(148 177) rotate(90)" stroke="#99926F" stroke-width="2"></path><path d="M400 119 L400 176" stroke="#99926F" stroke-width="1.8" data-key="S_B"></path><path d="M-7 -5 L0 0 L-7 5" transform="translate(400 177) rotate(90)" stroke="#99926F" stroke-width="2"></path><path d="M516 119 L516 138 Q516 149 527 149 L641 149 Q652 149 652 160 L652 176" stroke="#99926F" stroke-width="1.8" data-key="S_C"></path><path d="M-7 -5 L0 0 L-7 5" transform="translate(652 177) rotate(90)" stroke="#99926F" stroke-width="2"></path><path d="M148 276 L148 295 Q148 306 159 306 L293 306 Q304 306 304 317 L304 332" stroke="#99926F" stroke-width="1.8" data-key="A_D"></path><path d="M-7 -5 L0 0 L-7 5" transform="translate(304 333) rotate(90)" stroke="#99926F" stroke-width="2"></path><path d="M400 276 L400 332" stroke="#99926F" stroke-width="1.8" data-key="B_D"></path><path d="M-7 -5 L0 0 L-7 5" transform="translate(400 333) rotate(90)" stroke="#99926F" stroke-width="2"></path><path d="M652 276 L652 295 Q652 306 641 306 L507 306 Q496 306 496 317 L496 332" stroke="#99926F" stroke-width="1.8" data-key="C_D"></path><path d="M-7 -5 L0 0 L-7 5" transform="translate(496 333) rotate(90)" stroke="#99926F" stroke-width="2"></path><path d="M496 428 L496 470" stroke="#99926F" stroke-width="1.8" data-key="D_F"></path><path d="M-7 -5 L0 0 L-7 5" transform="translate(496 471) rotate(90)" stroke="#99926F" stroke-width="2"></path><path d="M268 521 L305 521" stroke="#99926F" stroke-width="1.8" data-key="E_F"></path><path d="M-7 -5 L0 0 L-7 5" transform="translate(306 521) rotate(0)" stroke="#99926F" stroke-width="2"></path><path d="M496 568 L496 623" stroke="#99926F" stroke-width="1.8" data-key="F_G"></path><path d="M-7 -5 L0 0 L-7 5" transform="translate(496 624) rotate(90)" stroke="#99926F" stroke-width="2"></path><path d="M318 675 L183 675 Q172 675 172 686 L172 741" stroke="#99926F" stroke-width="1.8" data-key="G_U"></path><path d="M-7 -5 L0 0 L-7 5" transform="translate(172 742) rotate(90)" stroke="#99926F" stroke-width="2"></path><path d="M103 745 L103 607 Q103 596 114 596 L347 596 Q358 596 358 585 L358 572" stroke="#629593" stroke-width="1.8" data-key="U_F"></path><path d="M-7 -5 L0 0 L-7 5" transform="translate(358 571) rotate(-90)" stroke="#629593" stroke-width="2"></path><path d="M496 723 L496 791" stroke="#99926F" stroke-width="1.8" data-key="G_P"></path><path d="M-7 -5 L0 0 L-7 5" transform="translate(496 792) rotate(90)" stroke="#99926F" stroke-width="2"></path><path d="M697 842 L766 842 Q777 842 777 831 L777 83 Q777 72 766 72 L607 72" stroke="#629593" stroke-width="1.8" data-key="P_S"></path><path d="M-7 -5 L0 0 L-7 5" transform="translate(606 72) rotate(180)" stroke="#629593" stroke-width="2"></path></g><g><rect rx="17" ry="17" y="658" height="34" fill="#FBF1C7" stroke="#578FF0" stroke-width="1.35" width="82" x="204"></rect><text x="245" y="681.5" text-anchor="middle" font-weight="600" font-size="18" fill="#286F70">未通过</text><rect rx="17" ry="17" y="741" height="34" fill="#FBF1C7" stroke="#578FF0" stroke-width="1.35" width="64" x="464"></rect><text x="496" y="764.5" text-anchor="middle" font-weight="600" font-size="18" fill="#286F70">通过</text><rect rx="17" ry="17" y="55" height="34" fill="#FBF1C7" stroke="#77A7A3" stroke-width="1.35" width="100" x="640"></rect><text x="690" y="78.5" text-anchor="middle" font-weight="600" font-size="18" fill="#286F70">下次审查</text></g><g><g class="node" data-key="S"><rect x="197" y="25" width="406" height="94" rx="19" ry="19" fill="#E5E4C1" stroke="#CFCBA7" stroke-width="1.45" stroke-dasharray="none"></rect><text x="400" y="64" text-anchor="middle" font-size="22" font-weight="700" fill="#286F70">Agent 独立审查代码</text><text x="400" y="95" text-anchor="middle" font-size="18" font-weight="500" fill="#326D6D">通过 REVIEW.md 选读相关专题</text></g><g class="node" data-key="A"><rect x="36" y="180" width="224" height="96" rx="19" ry="19" fill="#FAF1CD" stroke="#578FF0" stroke-width="1.45" stroke-dasharray="none"></rect><text x="148" y="220" text-anchor="middle" font-size="22" font-weight="700" fill="#286F70">发现缺陷</text><text x="148" y="251" text-anchor="middle" font-size="18" font-weight="500" fill="#326D6D">审查时发现并确认</text></g><g class="node" data-key="B"><rect x="288" y="180" width="224" height="96" rx="19" ry="19" fill="#FAF1CD" stroke="#578FF0" stroke-width="1.45" stroke-dasharray="none"></rect><text x="400" y="220" text-anchor="middle" font-size="22" font-weight="700" fill="#286F70">误报</text><text x="400" y="251" text-anchor="middle" font-size="18" font-weight="500" fill="#326D6D">把正常行为当成缺陷</text></g><g class="node" data-key="C"><rect x="540" y="180" width="224" height="96" rx="19" ry="19" fill="#FAF1CD" stroke="#578FF0" stroke-width="1.45" stroke-dasharray="none"></rect><text x="652" y="220" text-anchor="middle" font-size="22" font-weight="700" fill="#286F70">漏报</text><text x="652" y="251" text-anchor="middle" font-size="18" font-weight="500" fill="#326D6D">审查时遗漏，事后发现</text></g><g class="node" data-key="D"><rect x="235" y="336" width="330" height="92" rx="19" ry="19" fill="#E5E4C1" stroke="#CFCBA7" stroke-width="1.45" stroke-dasharray="none"></rect><text x="400" y="374" text-anchor="middle" font-size="22" font-weight="700" fill="#286F70">复盘审查结果</text><text x="400" y="405" text-anchor="middle" font-size="18" font-weight="500" fill="#326D6D">找出触发条件和判断依据</text></g><g class="node" data-key="F"><rect x="309" y="474" width="374" height="94" rx="19" ry="19" fill="#E5E4C1" stroke="#CFCBA7" stroke-width="1.45" stroke-dasharray="none"></rect><text x="496" y="513" text-anchor="middle" font-size="22" font-weight="700" fill="#286F70">提炼项目审查规则</text><text x="496" y="544" text-anchor="middle" font-size="18" font-weight="500" fill="#326D6D">触发条件 · 核对内容 · 排除误报</text></g><g class="node" data-key="E"><rect x="22" y="482" width="246" height="78" rx="19" ry="19" fill="#E5E4C1" stroke="#CFCBA7" stroke-width="1.45" stroke-dasharray="none"></rect><text x="145" y="529" text-anchor="middle" font-size="22" font-weight="700" fill="#286F70">历史 Bug 与项目经验</text></g><g class="node" data-key="G"><rect x="318" y="627" width="356" height="96" rx="19" ry="19" fill="#FBF1C7" stroke="#578FF0" stroke-width="1.75" stroke-dasharray="4 4"></rect><text x="496" y="667" text-anchor="middle" font-size="22" font-weight="700" fill="#286F70">对照项目源码和反例验证</text><text x="496" y="698" text-anchor="middle" font-size="18" font-weight="500" fill="#326D6D">能发现缺陷，也能排除误报吗？</text></g><g class="node" data-key="U"><rect x="33" y="745" width="224" height="94" rx="19" ry="19" fill="#E5E4C1" stroke="#CFCBA7" stroke-width="1.45" stroke-dasharray="none"></rect><text x="145" y="784" text-anchor="middle" font-size="22" font-weight="700" fill="#286F70">修正规则</text><text x="145" y="815" text-anchor="middle" font-size="18" font-weight="500" fill="#326D6D">补充适用条件或例外</text></g><g class="node" data-key="P"><rect x="295" y="795" width="402" height="94" rx="19" ry="19" fill="#307B76" stroke="#307B76" stroke-width="1.45" stroke-dasharray="none"></rect><text x="496" y="834" text-anchor="middle" font-size="22" font-weight="700" fill="#FFFFFF">把已验证的规则写入对应专题</text><text x="496" y="865" text-anchor="middle" font-size="18" font-weight="500" fill="#FFFFFF">通过 REVIEW.md 引导后续审查</text></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="914" viewBox="0 0 800 914" role="img" aria-label="图 3　从审查复盘到 REVIEW.md 专题规则的更新流程">
+<title>图 3　从审查复盘到 REVIEW.md 专题规则的更新流程</title>
+<style>:root{--bg:#fff;--fg:#2c3e50;--fg2:#707070;--line:#95a5a6;--nbg:#f5f5fa;--nstroke:#c9d0d8;
+--accent:#34495e;--accent-t:#fff;--blue:#0177b8;--green:#8ea885;--rose:#df7988;--amber:#ffb900;--purple:#6b69d6;
+--tint:.13;--seg-t:#1f2d3a}
+@media (prefers-color-scheme:dark){:root{--bg:#424242;--fg:#ecf0f1;--fg2:rgba(255,255,255,.72);--line:#a3adb5;
+--nbg:#4f4f4f;--nstroke:#707070;--accent:#ecf0f1;--accent-t:#2b2b2b;--blue:#5db4ea;--green:#a8c39d;
+--rose:#ef9aa8;--amber:#ffcb47;--purple:#a3a1f2;--tint:.22}}
+svg{font-family:"IBM Plex Mono","IBM Plex Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei UI","Microsoft YaHei","Noto Sans CJK SC","Noto Sans SC","Source Han Sans SC","WenQuanYi Micro Hei",sans-serif}
+.bg{fill:var(--bg)}
+text{fill:var(--fg);dominant-baseline:central}
+.tt{font-size:17px;font-weight:700}
+.st{font-size:14.5px;fill:var(--fg2)}
+.h1{font-size:19px;font-weight:700}
+.h2{font-size:14px;fill:var(--fg2)}
+.sm{font-size:13px;fill:var(--fg2)}
+.nt{font-size:14.5px}
+.bd{font-weight:700}
+.cd{font-family:"IBM Plex Mono",Consolas,"Cascadia Mono",Menlo,Monaco,"DejaVu Sans Mono","Liberation Mono","IBM Plex Sans SC","PingFang SC","Microsoft YaHei",monospace;font-size:.93em}
+.mono{font-family:"IBM Plex Mono",Consolas,"Cascadia Mono",Menlo,Monaco,"DejaVu Sans Mono","Liberation Mono","IBM Plex Sans SC","PingFang SC","Microsoft YaHei",monospace}
+.on-accent text,text.on-accent{fill:var(--accent-t)}
+.node{fill:var(--nbg);stroke:var(--nstroke);stroke-width:1.5}
+.accent{fill:var(--accent);stroke:var(--accent);stroke-width:1.5}
+.decision{fill:var(--bg);stroke:var(--accent);stroke-width:1.5;stroke-dasharray:5 4}
+.note{fill:var(--amber);fill-opacity:var(--tint);stroke:var(--amber);stroke-width:1.2}
+.blue{fill:var(--blue);fill-opacity:var(--tint);stroke:var(--blue);stroke-width:1.5}
+.green{fill:var(--green);fill-opacity:var(--tint);stroke:var(--green);stroke-width:1.5}
+.rose{fill:var(--rose);fill-opacity:var(--tint);stroke:var(--rose);stroke-width:1.5}
+.amber{fill:var(--amber);fill-opacity:var(--tint);stroke:var(--amber);stroke-width:1.5}
+.purple{fill:var(--purple);fill-opacity:var(--tint);stroke:var(--purple);stroke-width:1.5}
+.hl{fill:var(--blue);fill-opacity:var(--tint);stroke:none}
+.pill{fill:var(--bg);stroke:var(--nstroke);stroke-width:1.3}
+.pill.hi{stroke:var(--blue)}
+.ct{fill:none;stroke:var(--nstroke);stroke-width:1.5;stroke-dasharray:2 5;stroke-linecap:round}
+.ed{fill:none;stroke:var(--line);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ed.dash{stroke-dasharray:6 5}
+.ed.hi{stroke:var(--blue)}
+.ed.e-blue{stroke:var(--blue)}.ed.e-green{stroke:var(--green)}.ed.e-rose{stroke:var(--rose)}.ed.e-amber{stroke:var(--amber)}
+.ah{fill:var(--line);stroke:none}
+.ah.hi,.ah.e-blue{fill:var(--blue)}.ah.e-green{fill:var(--green)}.ah.e-rose{fill:var(--rose)}.ah.e-amber{fill:var(--amber)}
+.lb{fill:var(--bg);stroke:none}
+.ll{stroke:var(--nstroke);stroke-width:1.5;stroke-dasharray:6 6;fill:none}
+.tick{stroke:var(--nstroke);stroke-width:1;stroke-dasharray:3 4;fill:none}
+.axis{stroke:var(--line);stroke-width:1.2;fill:none}
+.seg{stroke:none}
+.seg-blue{fill:#7fb8e0}.seg-green{fill:#a6c79a}.seg-amber{fill:#ffcd57}.seg-gray{fill:#cfd5da}.seg-rose{fill:#efa4b0}
+text.seg-t{fill:var(--seg-t);font-size:14px;font-weight:700}</style>
+<rect class="bg" width="800" height="914"/>
+<path class="ed" d="M284 119 L284 138 Q284 149 273 149 L159 149 Q148 149 148 160 L148 176"/>
+<path class="ah" d="M0 0 L-9 -5 L-9 5 Z" transform="translate(148 177) rotate(90)"/>
+<path class="ed" d="M400 119 L400 176"/>
+<path class="ah" d="M0 0 L-9 -5 L-9 5 Z" transform="translate(400 177) rotate(90)"/>
+<path class="ed" d="M516 119 L516 138 Q516 149 527 149 L641 149 Q652 149 652 160 L652 176"/>
+<path class="ah" d="M0 0 L-9 -5 L-9 5 Z" transform="translate(652 177) rotate(90)"/>
+<path class="ed" d="M148 276 L148 295 Q148 306 159 306 L293 306 Q304 306 304 317 L304 332"/>
+<path class="ah" d="M0 0 L-9 -5 L-9 5 Z" transform="translate(304 333) rotate(90)"/>
+<path class="ed" d="M400 276 L400 332"/>
+<path class="ah" d="M0 0 L-9 -5 L-9 5 Z" transform="translate(400 333) rotate(90)"/>
+<path class="ed" d="M652 276 L652 295 Q652 306 641 306 L507 306 Q496 306 496 317 L496 332"/>
+<path class="ah" d="M0 0 L-9 -5 L-9 5 Z" transform="translate(496 333) rotate(90)"/>
+<path class="ed" d="M496 428 L496 470"/>
+<path class="ah" d="M0 0 L-9 -5 L-9 5 Z" transform="translate(496 471) rotate(90)"/>
+<path class="ed" d="M268 521 L305 521"/>
+<path class="ah" d="M0 0 L-9 -5 L-9 5 Z" transform="translate(306 521) rotate(0)"/>
+<path class="ed" d="M496 568 L496 623"/>
+<path class="ah" d="M0 0 L-9 -5 L-9 5 Z" transform="translate(496 624) rotate(90)"/>
+<path class="ed" d="M318 675 L183 675 Q172 675 172 686 L172 741"/>
+<path class="ah" d="M0 0 L-9 -5 L-9 5 Z" transform="translate(172 742) rotate(90)"/>
+<path class="ed hi" d="M103 745 L103 607 Q103 596 114 596 L347 596 Q358 596 358 585 L358 572"/>
+<path class="ah hi" d="M0 0 L-9 -5 L-9 5 Z" transform="translate(358 571) rotate(-90)"/>
+<path class="ed" d="M496 723 L496 791"/>
+<path class="ah" d="M0 0 L-9 -5 L-9 5 Z" transform="translate(496 792) rotate(90)"/>
+<path class="ed hi" d="M697 842 L766 842 Q777 842 777 831 L777 83 Q777 72 766 72 L607 72"/>
+<path class="ah hi" d="M0 0 L-9 -5 L-9 5 Z" transform="translate(606 72) rotate(180)"/>
+<rect class="node" x="197" y="25" width="406" height="94" rx="14"/>
+<text class="tt" x="400" y="61" text-anchor="middle" style="font-size:18px">Agent 独立审查代码</text>
+<text class="st" x="400" y="85" text-anchor="middle" style="font-size:15px">通过 REVIEW.md 选读相关专题</text>
+<rect class="blue" x="36" y="180" width="224" height="96" rx="14"/>
+<text class="tt" x="148" y="217" text-anchor="middle" style="font-size:18px">发现缺陷</text>
+<text class="st" x="148" y="241" text-anchor="middle" style="font-size:15px">审查时发现并确认</text>
+<rect class="blue" x="288" y="180" width="224" height="96" rx="14"/>
+<text class="tt" x="400" y="217" text-anchor="middle" style="font-size:18px">误报</text>
+<text class="st" x="400" y="241" text-anchor="middle" style="font-size:15px">把正常行为当成缺陷</text>
+<rect class="blue" x="540" y="180" width="224" height="96" rx="14"/>
+<text class="tt" x="652" y="217" text-anchor="middle" style="font-size:18px">漏报</text>
+<text class="st" x="652" y="241" text-anchor="middle" style="font-size:15px">审查时遗漏，事后发现</text>
+<rect class="node" x="235" y="336" width="330" height="92" rx="14"/>
+<text class="tt" x="400" y="371" text-anchor="middle" style="font-size:18px">复盘审查结果</text>
+<text class="st" x="400" y="395" text-anchor="middle" style="font-size:15px">找出触发条件和判断依据</text>
+<rect class="node" x="309" y="474" width="374" height="94" rx="14"/>
+<text class="tt" x="496" y="510" text-anchor="middle" style="font-size:18px">提炼项目审查规则</text>
+<text class="st" x="496" y="534" text-anchor="middle" style="font-size:15px">触发条件 · 核对内容 · 排除误报</text>
+<rect class="node" x="22" y="482" width="246" height="78" rx="14"/>
+<text class="tt" x="145" y="521" text-anchor="middle" style="font-size:18px">历史 Bug 与项目经验</text>
+<rect class="decision" x="318" y="627" width="356" height="96" rx="14"/>
+<text class="tt" x="496" y="664" text-anchor="middle" style="font-size:18px">对照项目源码和反例验证</text>
+<text class="st" x="496" y="688" text-anchor="middle" style="font-size:15px">能发现缺陷，也能排除误报吗？</text>
+<rect class="node" x="33" y="745" width="224" height="94" rx="14"/>
+<text class="tt" x="145" y="781" text-anchor="middle" style="font-size:18px">修正规则</text>
+<text class="st" x="145" y="805" text-anchor="middle" style="font-size:15px">补充适用条件或例外</text>
+<rect class="accent" x="295" y="795" width="402" height="94" rx="14"/>
+<text class="tt on-accent" x="496" y="831" text-anchor="middle" style="font-size:18px">把已验证的规则写入对应专题</text>
+<text class="st on-accent" x="496" y="855" text-anchor="middle" style="font-size:15px">通过 REVIEW.md 引导后续审查</text>
+<rect class="pill" x="204" y="658" width="82" height="34" rx="17"/>
+<text class="tt" x="245" y="675" text-anchor="middle" style="font-size:15px">未通过</text>
+<rect class="pill" x="464" y="741" width="64" height="34" rx="17"/>
+<text class="tt" x="496" y="758" text-anchor="middle" style="font-size:15px">通过</text>
+<rect class="pill hi" x="640" y="55" width="100" height="34" rx="17"/>
+<text class="tt" x="690" y="72" text-anchor="middle" style="font-size:15px">下次审查</text>
+</svg>
